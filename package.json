@@ -1,0 +1,14 @@
+{
+  "name": "qa-playwright-sandbox",
+  "version": "1.0.0",
+  "description": "QA candidate coding challenge sandbox — debug and fix a broken Playwright test suite",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@axe-core/playwright": "^4.9.0"
+  }
+}

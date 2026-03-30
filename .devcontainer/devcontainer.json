@@ -1,0 +1,12 @@
+{
+  "name": "QA Playwright Sandbox",
+  "image": "mcr.microsoft.com/playwright:v1.44.0-jammy",
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-playwright.playwright"
+      ]
+    }
+  }
+}
